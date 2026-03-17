@@ -1,0 +1,74 @@
+{
+  "products": [
+    
+    { "id": 1, "title": "Men Classic T-Shirt", "description": "Soft cotton t-shirt for everyday wear.", "price": 25, "category": "men", "image": "/Images/pic18.png", "rating": 4.5, "inStock": true, "isNew": true },
+
+    { "id": 2, "title": "Men Slim Fit Jeans", "description": "Stretch slim fit jeans.", "price": 60, "category": "men", "image": "/Images/pic19.png", "rating": 4.3, "inStock": true, "isNew": false },
+    
+    { "id": 3, "title": "Men Hoodie", "description": "Warm fleece hoodie.", "price": 55, "category": "men", "image": "/Images/pic20.png", "rating": 4.6, "inStock": true, "isNew": true },
+    
+    { "id": 4, "title": "Men Casual Shirt", "description": "Casual button shirt.", "price": 40, "category": "men", "image": "/Images/pic21.png", "rating": 4.2, "inStock": true, "isNew": false },
+    
+    { "id": 5, "title": "Men Sports Jacket", "description": "Lightweight sports jacket.", "price": 80, "category": "men", "image": "/Images/pic22.png", "rating": 4.8, "inStock": true, "isNew": true },
+    
+    { "id": 6, "title": "Men Formal Suit", "description": "Elegant formal suit.", "price": 150, "category": "men", "image": "/Images/pic23.png", "rating": 4.9, "inStock": true, "isNew": false },
+    
+    { "id": 7, "title": "Men Cargo Pants", "description": "Comfortable cargo pants.", "price": 50, "category": "men", "image": "/Images/pic24.png", "rating": 4.1, "inStock": true, "isNew": false },
+    
+    { "id": 8, "title": "Men Leather Jacket", "description": "Premium leather jacket.", "price": 120, "category": "men", "image": "/Images/pic25.png", "rating": 4.7, "inStock": false, "isNew": true },
+    
+    { "id": 9, "title": "Men Polo Shirt", "description": "Classic polo design.", "price": 35, "category": "men", "image": "/Images/pic26.png", "rating": 4.4, "inStock": true, "isNew": false },
+    
+    { "id": 10, "title": "Men Shorts", "description": "Summer casual shorts.", "price": 30, "category": "men", "image": "/Images/pic27.png", "rating": 4.0, "inStock": true, "isNew": true },
+    
+
+    { "id": 11, "title": "Women Floral Dress", "description": "Light floral summer dress.", "price": 45, "category": "women", "image": "/Images/pic28.png", "rating": 4.7, "inStock": true, "isNew": true },
+    
+    { "id": 12, "title": "Women Blouse", "description": "Elegant daily blouse.", "price": 35, "category": "women", "image": "/Images/pic29.png", "rating": 4.3, "inStock": true, "isNew": false },
+    
+    { "id": 13, "title": "Women Skinny Jeans", "description": "Stretch skinny jeans.", "price": 55, "category": "women", "image": "/Images/pic30.png", "rating": 4.6, "inStock": true, "isNew": false },
+    
+    { "id": 14, "title": "Women Jacket", "description": "Stylish winter jacket.", "price": 90, "category": "women", "image": "/Images/pic31.png", "rating": 4.8, "inStock": true, "isNew": true },
+    
+    { "id": 15, "title": "Women Hoodie", "description": "Comfortable hoodie.", "price": 50, "category": "women", "image": "/Images/pic32.png", "rating": 4.2, "inStock": true, "isNew": false },
+    
+    { "id": 16, "title": "Women Skirt", "description": "Elegant midi skirt.", "price": 40, "category": "women", "image": "/Images/pic33.png", "rating": 4.4, "inStock": true, "isNew": false },
+    
+    { "id": 17, "title": "Women Formal Suit", "description": "Professional office suit.", "price": 140, "category": "women", "image": "/Images/pic34.png", "rating": 4.9, "inStock": true, "isNew": true },
+    
+    { "id": 18, "title": "Women Cardigan", "description": "Soft knit cardigan.", "price": 60, "category": "women", "image": "/Images/pic35.png", "rating": 4.5, "inStock": true, "isNew": false },
+    
+    { "id": 19, "title": "Women Top", "description": "Casual cotton top.", "price": 25, "category": "women", "image": "/Images/pic36.png", "rating": 4.1, "inStock": true, "isNew": false },
+    
+    { "id": 20, "title": "Women Coat", "description": "Long winter coat.", "price": 160, "category": "women", "image": "/Images/pic37.png", "rating": 4.8, "inStock": false, "isNew": true },
+    
+
+    { "id": 21, "title": "Kids T-Shirt", "description": "Soft cotton kids t-shirt.", "price": 20, "category": "kids", "image": "/Images/pic38.png", "rating": 4.4, "inStock": true, "isNew": true },
+    
+    { "id": 22, "title": "Kids Hoodie", "description": "Warm hoodie for kids.", "price": 30, "category": "kids", "image": "/Images/pic39.png", "rating": 4.6, "inStock": true, "isNew": false },
+    
+    { "id": 23, "title": "Kids Jeans", "description": "Durable kids jeans.", "price": 35, "category": "kids", "image": "/Images/pic40.png", "rating": 4.2, "inStock": true, "isNew": false },
+    
+    { "id": 24, "title": "Kids Jacket", "description": "Winter jacket for children.", "price": 50, "category": "kids", "image": "/Images/pic41.png", "rating": 4.7, "inStock": true, "isNew": true },
+    
+    { "id": 25, "title": "Kids Pajamas", "description": "Soft night pajamas.", "price": 28, "category": "kids", "image": "/Images/pic42.png", "rating": 4.3, "inStock": true, "isNew": false },
+    
+    { "id": 26, "title": "Kids Dress", "description": "Cute girls dress.", "price": 40, "category": "kids", "image": "/Images/pic43.png", "rating": 4.8, "inStock": true, "isNew": true },
+    
+    { "id": 27, "title": "Kids Shorts", "description": "Summer shorts for kids.", "price": 18, "category": "kids", "image": "/Images/pic44.png", "rating": 4.0, "inStock": true, "isNew": false },
+    
+    { "id": 28, "title": "Kids Sweater", "description": "Warm knit sweater.", "price": 32, "category": "kids", "image": "/Images/pic45.png", "rating": 4.5, "inStock": true, "isNew": false },
+    
+    { "id": 29, "title": "Kids School Uniform", "description": "Comfortable school uniform set.", "price": 45, "category": "kids", "image": "/Images/pic46.png", "rating": 4.6, "inStock": true, "isNew": true },
+    
+    { "id": 30, "title": "Kids Winter Coat", "description": "Heavy winter coat.", "price": 70, "category": "kids", "image": "/Images/pic47.png", "rating": 4.9, "inStock": false, "isNew": true },
+
+    {"id": 31, "title": "Classic White T-Shirt", "price": 25, "description": "Premium cotton classic white t-shirt with a comfortable fit for everyday wear." , "image": "/Images/pic15.jpg"},
+
+    {"id": 32, "title": "Black Streetwear Tee", "price": 25 ,"descri ption": "Modern black streetwear t-shirt designed with a stylish minimal look." , "image": "/Images/pic6.jpg"},
+
+    { "id": 33, "title": "Oversized Graphic T-Shirt", "price": 35, "description": "Trendy oversized t-shirt with a bold graphic print for a unique urban style." , "image": "/Images/pic14.jpg"}
+
+
+  ]
+}
